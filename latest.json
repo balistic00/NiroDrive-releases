@@ -1,5 +1,5 @@
 {
-  "versionName": "1.27.0",
-  "notes": "Rampa uyarısı ve güzergâh tahmini.\n- İlerideki rampa ve iniş önceden söyleniyor: \"1,4 km sonra rampa\", hız önerisi ve önündeki 8 km'nin yükseklik grafiği. İnişten önce gazı bırakma ve rejeni artırma önerisi, yaklaşık kazanılacak enerjiyle geliyor. Sürüş ekranında, harita üstü uyarıda ve Android Auto'da görünüyor. Başlatılan rotada ya da daha önce gidilen bildik yolda çalışır.\n- Uygulama sürüşlerin güzergâhını telefonda saklıyor. En az üç ayrı günde benzer saatte gidilen yer Plan sekmesinde \"Bu saatte genelde\" kartında çıkıyor; tek dokunuşla rota kuruluyor. Rota başlatılmasa da bildik yol tanınıyor, kalan yol ve tahmini varış şarjı yazıyor.\n- Güzergâh hafızası Araç sekmesinden kapatılıp silinebiliyor. Kayıt telefondan çıkmıyor: Google yedeğine, uygulama yedeğine ve loga girmiyor.",
-  "apkUrl": "https://github.com/balistic00/NiroDrive-releases/releases/download/v1.27.0/NiroDrive-v1.27.0.apk"
+  "versionName": "1.30.1",
+  "notes": "Yeni panel, daha iyi harita ve rota düzeltmeleri.\n- Panel yenilendi: büyük hız yazısı, şarj ve menzil çubuğu, batarya ısısı, rotada yaklaşan istasyon; rota yokken yakın ve favori istasyonlar.\n- Haritada Türkiye'deki bütün istasyonlar görünüyor. Favoriler yıldızla ve adıyla çıkıyor; istasyon arama, Favoriler filtresi ve \"Konumuma dön\" eklendi.\n- Eski Android sürümlerinde (Android 9 ve altı) çalışmayan rota planlama düzeltildi. Uzun rotalarda hava bilgisi daha güvenilir.\n- Seçilen hedef konumuyla hatırlanıyor; aynı adlı başka bir yere rota çizilmiyor.\n- GPS modunda araç dururken yol ve şarj artmıyor.",
+  "apkUrl": "https://github.com/balistic00/NiroDrive-releases/releases/download/v1.30.1/NiroDrive-v1.30.1.apk"
 }
