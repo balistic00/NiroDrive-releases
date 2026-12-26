@@ -1,5 +1,5 @@
 {
-  "versionName": "1.33.2",
-  "notes": "Panel'de acil durum kartı, tek dokunuşla yol tarifi ve hız gösterimi düzeltmesi.\n- Panel'deki rejen/güç/yokuş simgelerinin yerine Acil durum kartı geldi: en yakın hastaneler ve eczane, 112 düğmesi. İnternet yokken de çalışır.\n- \"Nöbetçi eczaneler\" bulunduğun ilçenin güncel nöbetçilerini açar (internet ister, kaynak: nobetcieczaneler.org). Gitmeden önce telefonla sor.\n- \"Git\" düğmeleri Google Haritalar'da yol tarifini hemen başlatır.\n- Hız gösterimi düzeltildi: Android Auto ekranı 2 saniyede bir yenilenir; yavaş giderken \"Duruyor\" yazmaz.\n- Hyundai Kona 64 kWh, Volkswagen ID.4 ve Renault Megane E-Tech için OBD okuması eklendi. Bu araçlarda henüz denenmedi; değerleri aracın ekranıyla karşılaştırın.\nKaynaklar: hastane ve eczane listesi © OpenStreetMap katılımcıları (ODbL); diğer araçların OBD bilgileri OBDb (github.com/OBDb, CC BY-SA 4.0).",
-  "apkUrl": "https://github.com/balistic00/NiroDrive-releases/releases/download/v1.33.2/NiroDrive-v1.33.2.apk"
+  "versionName": "1.34.0",
+  "notes": "Android Auto ekranına en yakın hastane eklendi.\n- Araç ekranındaki istasyon listesinin son satırında en yakın hastane var, haritada kırmızı H ile görünür. Satıra dokununca araçtaki navigasyon açılır. İnternet yokken de listelenir.\n- Hastaneye yer açmak için araç ekranındaki istasyon sayısı 6'dan 5'e indi.\nKaynak: hastane listesi © OpenStreetMap katılımcıları (ODbL).",
+  "apkUrl": "https://github.com/balistic00/NiroDrive-releases/releases/download/v1.34.0/NiroDrive-v1.34.0.apk"
 }
