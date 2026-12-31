@@ -1,5 +1,5 @@
 {
-  "versionName": "1.38.1",
-  "notes": "Kia EV2 42 kWh gerçek araçta denendi.\n- Test sürüşünde (31 Aralık 2026, 7 km) şarj yüzdesi başta ve sonda aracın ekranıyla aynı çıktı; hız GPS ile, gidilen yol kilometre sayacıyla uyumlu. Araç listesindeki açıklama buna göre değişti.\n- EV2'de bağlantının ilk dakikalarında hız yaklaşık %9 düşük görünüyordu; motor devrinden hız katsayısı kayıttan ölçülen değere getirildi (10,6 yerine 11,6). IONIQ 3 aynı katsayıyla başlar.\n- EV2 toplam enerji sayaçlarını 0 gönderiyor. Bağlantı yokken yapılan şarj 0 kWh kaydedilir, batarya karnesinde \"0 kWh\" yazardı; artık şarj yüzdesinden hesaplanır, karnede satır çıkmaz.\n- Niro EV'nin okuması değişmedi.",
-  "apkUrl": "https://github.com/balistic00/NiroDrive-releases/releases/download/v1.38.1/NiroDrive-v1.38.1.apk"
+  "versionName": "1.38.2",
+  "notes": "Sesli uyarılar kapalı, Sesli Koç daha yüksek ve daha anlaşılır.\n- Panel'deki \"Sesli uyarı\" artık kapalı gelir; güncellemede önceden açık olan telefonlarda da kapanır. Aynı satıra dokunarak açılır.\n- Bu ayar sürüş uyarısı bildirimlerinin sesini de kapsar: kapalıyken bildirim ekranda belirir, ses çıkarmaz. Şarj bildirimleri ve kalkış hatırlatıcısı değişmedi.\n- Sesli Koç 6 dB daha yüksek (telefon desteklemiyorsa eskisi gibi), biraz daha yavaş okur ve telefonda yüklü daha kaliteli bir Türkçe ses varsa onu kullanır.",
+  "apkUrl": "https://github.com/balistic00/NiroDrive-releases/releases/download/v1.38.2/NiroDrive-v1.38.2.apk"
 }
